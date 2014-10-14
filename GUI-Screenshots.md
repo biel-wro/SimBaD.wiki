@@ -1,3 +1,6 @@
+# Screenshots page
+On this page we present few screenshots from early version of the Graphical User Interface (GUI). 
+
 ![screenshot1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/Menu.jpg)
 Screenshot 1.: Menu options include creation of new model, opening model saved previously. When model is active parameters can be changed.
 
