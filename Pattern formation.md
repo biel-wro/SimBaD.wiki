@@ -23,9 +23,10 @@ Using our software the simulation for the following set of parameters
 was run for 90 units of time. The starting distribution was one particle in the origin point. The produced results can be viewed as an
 [animation](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4) (7.1 MB).
 
-On the video one can clearly see the hexagonal pattern being formed which is a rather surprising phenomenon for a such simple system. The cut-off present in the birth condition is not the direct reason for the formation of pattern since other steep functions like atan or tanh produce similar results.  
+On the video one can clearly see the hexagonal pattern being formed which is a rather surprising phenomenon for a such simple system. The cut-off function in the birth condition is not the direct reason for the emergence of pattern since other steep functions like atan or tanh produce similar results.  
 
 other animations
+
 [download animation1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/simple_gauss.mp4)
 
 [download animation2](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4)
