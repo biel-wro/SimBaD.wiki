@@ -21,7 +21,7 @@ Using our software the simulation for the following set of parameters
 * _C_ = 314
 
 was run for time from 90 units of time. The starting distribution was one particle in the origin point. The produced results can be viewed as an animation. Available 
-[here (7.1 MB) ](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4) .
+[here](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4) (7.1 MB).
 
 [download animation1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/simple_gauss.mp4)
 
