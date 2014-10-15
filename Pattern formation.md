@@ -4,16 +4,20 @@ _Note: on some browsers animations might not work. If this is the case, please u
 
 ### The simple system
 Consider a system of identical particles in a 2D space. There are two types events that can occur:
-* death of a particle - the particle is removed from the system,
-* birth of a particle - one of the existing particles causes the creation (birth) of the new particle which is added to the system.
+* a death of a particle - the particle is removed from the system,
+* a birth of a particle - one of the existing particles causes the creation (birth) of the new particle which is added to the system.
 
-The death has a constant rate - the probability that the particle dies is the given moment is constant. This means that particles' lifetime is has an exponential distribution.
+The death has a constant rate _d_ - the probability that the particle dies is the given moment is constant. This means that particles' lifetime is has an exponential distribution with some expected lifetime 1/_d_.
 
-The probability that given particle gives birth to another one is dependent on other particles.
+The probability that given particle gives birth to another one is dependent on other particles, especially on those in the proximity of the both parent and child particles. A particle can not give birth if within the radius _R_ around the particle there are more than _C_ other particles. Above this threshold the particle might give a birth with the constant intensity _b_.
+
+The placement of the offspring particle was drawn from the 2D Gaussian distribution centered around the parent particle and standard deviation equal to _r_ in each direction.
+
+[download animation3](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4)
 
 [download animation1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/simple_gauss.mp4)
 
 [download animation2](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4)
 
-[download animation3](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4)
+
   
