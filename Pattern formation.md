@@ -1,6 +1,6 @@
 On this page we present some preliminary results for the pattern formation model.
 
-_Note: on some browsers animations might not work. If this is the case, please use a different browser or try to download the file (right click→save as..)_ and use a regular video player.
+_Note: on some browsers animations might not work. If this is the case, please use a different browser or try to download the file (right click→save as...)_ and open the file in a good regular video player.
 
 ### The simple system
 Consider a system of identical particles in a 2D space. There are two types events that can occur:
@@ -13,9 +13,14 @@ The probability that given particle gives birth to another one is dependent on o
 
 The placement of the offspring particle was drawn from the 2D Gaussian distribution centered around the parent particle and standard deviation _r_ in every direction.
 
-
-
-[download animation3](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4)
+Using our software the simulation for the following set of parameters
+* _b_ = 10
+* _d_ = 1
+* _R_ = 10
+* _r_ = 1
+* _C_ = 314
+was run for time from 90 units of time. The starting distribution was one particle in the origin point. The results can be viewed on this 
+[animation](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_gauss.mp4).
 
 [download animation1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/simple_gauss.mp4)
 
