@@ -37,7 +37,7 @@ One can see that the pattern is blurred, but still present. It's worth noticing 
 Because the simulation of the simplest model produced interesting results, further investigation was carried out. A mesoscopic equation was obtained from the microscopic model in a straightforward way and - instead of working on individual points it describes the density of the points and all the constants had to be rescaled.
 
 The equation was solved numerically by the Euler method in a simple script in GNU Octave.
-The [animation](http://zsjpw.iiar.pwr.wroc.pl/~tozanski/simbad/hs_cont_gs_loc.mp4)(925 KB) presents the result. It stays with great correspondence with microscopic model.
+The [animation](http://zsjpw.iiar.pwr.wroc.pl/~tozanski/simbad/hs_cont_gs_loc.mp4)(925 KB) presents the result. It stays with great correspondence with the microscopic model.
 
 
 
