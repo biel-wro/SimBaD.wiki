@@ -28,8 +28,16 @@ On the video one can clearly see the hexagonal pattern being formed which is a r
 ### Density-dependent offspring placement
 A slightly more complex system had been studied  simplification of which lead to the system described above. By making offspring placement dependent on density the particles were forced to not end up to close to each other which resembles the real systems where two objects can not occupy the same spot due to their physical properties.
 
-The data produced by our software can be viewed on the
-[animation](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4). One can see that the pattern is blurred but still present.
+The simulation over first 90 units of time was run on our software and is available as an 
+[animation](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4)(23 MB). 
+
+One can see that the pattern is blurred, but still present. It's worth noticing that the speed of the expansion (front wave propagation) is higher then in the previous results.
+
+### Mesoscopic simulation
+Because the simulation of the simplest model produced interesting results, further investigation was carried out. A mesoscopic equation was obtained from the microscopic model in a straightforward way and - instead of working on individual points it describes the density of the points and all the constants had to be rescaled.
+
+The equation was solved numerically by the Euler method in a simple script in GNU Octave.
+The [animation](http://zsjpw.iiar.pwr.wroc.pl/~tozanski/simbad/hs_cont_gs_loc.mp4)(925 KB) presents the result. It stays with great correspondence with microscopic model.
 
 
 
