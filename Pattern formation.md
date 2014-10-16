@@ -1,6 +1,6 @@
 On this page we present some preliminary results for the pattern formation model.
 
-_Note: on some browsers animations might not work. If this is the case, please use a different browser or try to download the file (right click→save as...)_ and open the file in a good regular video player.
+_Note: on some browsers (observed on Safari) animations might not work. If this is the case, please use a different browser or try to download the file (right click→save as...)_ and open the file in a good regular video player.
 
 ### The simple system
 Consider a system of identical particles in a 2D space. There are two types events that can occur:
