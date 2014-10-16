@@ -25,11 +25,13 @@ was run for 90 units of time. The starting distribution was one particle in the 
 
 On the video one can clearly see the hexagonal pattern being formed which is a rather surprising phenomenon for a such simple system. The cut-off function in the birth condition is not the direct reason for the emergence of pattern since other steep functions like atan or tanh produce similar results.  
 
-other animations
+### Density-dependent offspring placement
+A slightly more complex system had been studied  simplification of which lead to the system described above. By making offspring placement dependent on density the particles were forced to not end up to close to each other which resembles the real systems where two objects can not occupy the same spot due to their physical properties.
 
-[download animation1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/simple_gauss.mp4)
+The data produced by our software can be viewed on the
+[animation](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4). One can see that the pattern is blurred but still present.
 
-[download animation2](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/model_hs_density_preserved.mp4)
+
 
 
   
