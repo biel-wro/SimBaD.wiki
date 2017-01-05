@@ -1,4 +1,4 @@
-On this page we present few screenshots from early version of the Graphical User Interface (GUI). 
+On this page we present few screenshots from old version of the Graphical User Interface (GUI). 
 
 ![screenshot1](http://swing.iiar.pwr.wroc.pl/~tozanski/simbad/Menu.jpg)
 
